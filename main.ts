@@ -1,6 +1,9 @@
 // News-image entry (Node 22, standard library only): the front page is the
 // entry.png beside this file, and this program copies it to the output
 // directory, /output inside the grader (or MAKEFUN_OUTPUT_DIR when set).
+// The front page sums up Thursday, 3 December 2026: Kyiv under fire as the
+// lead, then the NATO split over intercepts, Washington, Sudan, the boat
+// tragedy off Mauritania, chess and SpaceX, on a 1024x1024 PNG.
 // The picture must stay a whole PNG or JPEG of at most 1 MiB and 1024 by
 // 1024 pixels; the checks below print a warning on stderr when it is not,
 // so a local run shows it before submitting. Run it twice and the bytes
